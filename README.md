@@ -24,8 +24,8 @@ Alternatively:
 Run Tailscale on Home Assistant to connect the host and its local networks to a
 tailnet.
 
-- App release: `0.29.11`
-- Tailscale: `1.106.5`
+- App release: `0.29.12`
+- Tailscale: `1.106.6`
 - Architectures: `aarch64`, `amd64`
 - [Documentation](tailscale/DOCS.md)
 - [Source and issue tracker](https://github.com/liliainbloom/homeassistant-app-tailscale)
